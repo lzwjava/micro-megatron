@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-megatron"
+version = "0.1.0"
+description = "A tiny GPT trainer with tensor, pipeline and data parallelism"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+
+[tool.setuptools]
+packages = ["micro_megatron"]
