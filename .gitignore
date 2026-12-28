@@ -7,3 +7,5 @@ checkpoints/
 *.pt
 *.log
 bench-results.json
+
+server.sh
